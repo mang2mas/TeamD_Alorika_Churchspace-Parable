@@ -204,3 +204,9 @@ every push and pull request.
   [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md), [docs/SAFETY_AND_PRIVACY.md](docs/SAFETY_AND_PRIVACY.md)
   and [docs/ROADMAP.md](docs/ROADMAP.md).
 - Contributor rules (including for AI coding assistants) are in [CLAUDE.md](CLAUDE.md).
+
+## 7. Contributors
+- **Nash Alexander Dela Cruz**
+- **Thomas Flordaliza**
+- **John David Romero**
+- **Chester Escoton**
